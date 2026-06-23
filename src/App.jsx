@@ -15,23 +15,21 @@ function App() {
     return coincideEstado && coincideTitulo;
   });
 
-  // ETAPA 5: Contador automático de libros que son novedad
   const totalNovedades = libros.filter(libro => libro.esNovedad).length;
 
   return (
     <div style={{ padding: '20px', fontFamily: 'sans-serif', maxWidth: '800px', margin: '0 auto' }}>
       <h1>BiblioApp - Catálogo Digital</h1>
       
-      {/* Indicador de novedades de la biblioteca */}
       <div style={{ backgroundColor: '#007bff', color: '#fff', padding: '10px', borderRadius: '4px', marginBottom: '20px', fontWeight: 'bold' }}>
-        🔥 ¡Tenemos {totalNovedades} novedades en el catálogo que te pueden interesar!
+        ¡Tenemos {totalNovedades} novedades en el catálogo que te pueden interesar!
       </div>
 
       <hr style={{ margin: '20px 0' }} />
       
       <FiltroEstado 
-        filtroActual={filtro}
-        alCambiarFiltro={setFiltro}
+        estadoSeleccionado={filtro}
+        alCambiarEstado={setFiltro}
         textoBusqueda={busqueda}
         alCambiarBusqueda={setBusqueda}
       />
