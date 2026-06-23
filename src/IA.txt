@@ -1,0 +1,19 @@
+Bitácora de Uso de Inteligencia Artificial (IA) - Evaluación 3
+Estudiante: Brian
+Carrera: Analista Programador - INACAP
+
+Durante el desarrollo de esta evaluación, se utilizó Inteligencia Artificial (Generative AI) como herramienta de soporte técnico en fases específicas del proyecto, principalmente enfocadas en la depuración de errores de importación y en el formateo ágil de componentes visuales.
+
+Detalle de las consultas realizadas y asistencia obtenida:
+
+1. Resolución de Errores de Construcción (Vite):
+Se consultó a la IA tras experimentar errores de pre-transformación en la consola de Vite ("Failed to resolve import"). La asistencia permitió identificar rápidamente un desfase de nombres entre archivos del sistema (LibroCard.jsx vs LibrosCard.jsx) y corregir la consistencia en las declaraciones de importación en ListaLibros.jsx.
+
+2. Control de Errores en Tiempo de Ejecución (Runtime Errors):
+Al renderizar el catálogo, la aplicación arrojó un error crítico de tipo "TypeError: Cannot read properties of undefined (reading 'join')". Con la ayuda de la IA, se analizó la traza de la consola y se determinó que la propiedad 'autores' venía vacía o nula para ciertos registros. Se implementó una solución defensiva utilizando encadenamiento opcional (optional chaining) y operadores de cortocircuito para asegurar que el renderizado no se rompiera.
+
+3. Sincronización de Componentes (Props):
+Tras reestructurar el archivo FiltroEstado.jsx, se presentó un conflicto donde los botones no ejecutaban los cambios de estado correctamente debido a nombres de propiedades mal emparejados entre el componente padre (App.jsx) y el hijo. La IA ayudó a mapear visualmente las funciones de actualización del useState (setFiltro) con los nombres requeridos por el componente, resolviendo el problema.
+
+Conclusión:
+La IA se utilizó estrictamente como un entorno de co-piloto para optimizar los tiempos de resolución de bugs visuales y problemas de sintaxis en React.
