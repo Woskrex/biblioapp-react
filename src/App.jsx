@@ -1,14 +1,13 @@
 // src/App.jsx
 import { libros } from './data/libros';
+import ListaLibros from './components/ListaLibros';
 
 function App() {
-  // Verificación en consola obligatoria para la Etapa 1
-  console.log("Datos de los libros cargados:", libros);
-
   return (
-    <div style={{ padding: '20px', fontFamily: 'sans-serif' }}>
+    <div style={{ padding: '20px', fontFamily: 'sans-serif', maxWidth: '800px', margin: '0 auto' }}>
       <h1>BiblioApp - Catálogo Digital</h1>
-      <p>El proyecto base está listo y cargando los datos correctamente.</p>
+      <hr style={{ margin: '20px 0' }} />
+      <ListaLibros libros={libros} />
     </div>
   );
 }
